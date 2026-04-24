@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreamFlix - Seu Entretenimento Favorito</title>
+    <link rel="stylesheet" href="/macacos.css">
+</head>
+<body>
+    <!-- PÁGINA DE PERFIL -->
+    <div id="profilePage" class="page active">
+        <div class="profile-container">
+            <div class="profile-content">
+                <h1>Quem está assistindo?</h1>
+                <div class="profiles-grid">
+                    <div class="profile-card" onclick="selectProfile('João')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS97h5PsMDsjpHqK3_jSbKU2OS1VMQVsKYAzg&s" alt="João">
+                        <p>João</p>
+                    </div>
+                    <div class="profile-card" onclick="selectProfile('Maria')">
+                        <img src="https://fastcompanybrasil.com/wp-content/uploads/2025/05/6-habitos-simples-de-pessoas-que-estao-verdadeiramente-felizes-com-a-vida.jpg" alt="Maria">
+                        <p>Maria</p>
+                    </div>
+                    <div class="profile-card" onclick="selectProfile('Carlos')">
+                        <img src="https://engenharia360.com/wp-content/uploads/2019/05/esta-pessoa-nao-existe-engenharia360-4.png" alt="Carlos">
+                        <p>Carlos</p>
+                    </div>
+                    <div class="profile-card" onclick="selectProfile('Ana')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7SgpEZGTQEXXRiwi1tOE3JcFtzxzPLJp7Hg&s" alt="Ana">
+                        <p>Ana</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PÁGINA INICIAL -->
+    <div id="homePage" class="page">
+        <nav class="navbar">
+            <div class="navbar-left">
+                <h2 class="logo">StreamFlix</h2>
+                <div class="nav-menu">
+                    <a href="#" class="nav-link active">Início</a>
+                    <a href="#" class="nav-link">Séries</a>
+                    <a href="#" class="nav-link">Filmes</a>
+                    <a href="#" class="nav-link">Populares</a>
+                </div>
+            </div>
+            <div class="navbar-right">
+                <button class="search-btn">🔍</button>
+                <div class="profile-menu">
+                    <img id="profilePic" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7SgpEZGTQEXXRiwi1tOE3JcFtzxzPLJp7Hg&s" alt="Perfil">
+                    <button onclick="backToProfile()" class="logout-btn">Sair</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO BANNER -->
+        <div class="hero-banner">
+            <div class="hero-content">
+                <h1>Bem-vindo ao StreamFlix</h1>
+                <p>Descubra seus filmes e séries favoritos</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">▶ Assistir Agora</button>
+                    <button class="btn btn-secondary">ℹ Mais Informações</button>
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- SEÇÕES DE CONTEÚDO -->
+        <div class="content-container">
+            <!-- Seção de Destaque -->
+            <section class="content-section">
+                <h2 class="section-title">Em Destaque</h2>
+                <div class="carousel">
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABVwCaQSRJfk_qhT5yoTtctYf646PUVJtz2GLU0bL_hxn95cC-r6AoAFDW3PA9y4xUQzS-H4yJI5Y4zEWnSfSQCWALeV2xAvGhKoi2qNI.webp?r=12b" alt="jogador número 1">
+                        <div class="item-info">
+                            <h3>jogador número 1</h3>
+                            <p class="rating">⭐ 8.5/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABcJQM2bmJ9rvz7FGLHgayl1WMaVmIL6R-jqgKfPz1-n-eJB7HbehEOopjjaVTHAqhkSlrskDMnVx4kmcgCXr87_04NyNtLQp49NvxnhB.webp?r=aea" alt="gladiador 2">
+                        <div class="item-info">
+                            <h3>gladiador 2</h3>
+                            <p class="rating">⭐ 9.0/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABS4pZglRU3zusu7Wp58lqtiUSQouZX9mx1TP6Eo1nwEOQXA9_hE6awNH2ZHuIRQJxcfVZVpjlLQaJhf6O30mBtgiHUqkbdIqW1gp3hUJ.webp?r=1cc" alt="o cavaleiro das trevas">
+                        <div class="item-info">
+                            <h3>o cavaleiro das trevas</h3>
+                            <p class="rating">⭐ 8.8/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABcbEG_0wcF4jf7XcJB_AaTUcF6ezoV2byfgtifNtSVbqAjFuRYhD8dNQC52xAaJdq9P1AK_aduMejvq0KSNVkqZ2h2FaOnaee1IR0gUL.webp?r=a34" alt="pulp fiction">
+                        <div class="item-info">
+                            <h3>pulp fiction</h3>
+                            <p class="rating">⭐ 8.2/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABcspI64sKTA2wSyNs7ABR94rlbm3KR2nOLY14inRIdW6t3LhQnyRqwN2fY26VEKZU8MtgcUgLdsukcUlE6nVHPjXoroVQ_pzUhfM75yj.webp?r=eb6" alt="jurssic park">
+                        <div class="item-info">
+                            <h3>jurssic park</h3>
+                            <p class="rating">⭐ 9.2/10</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Ação -->
+            <section class="content-section">
+                <h2 class="section-title">Ação e Aventura</h2>
+                <div class="carousel">
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABavjMhOaHAvn6M9w5WwwAUfsXxb5JYUZZPqpKCdtJRjBGZf33y4ocvVV21CfuI079O0Ubo45vA61Z4TGQDz-0dARlrwEJkzwCg70-X5B.webp?r=907" alt="zona de risco">
+                        <div class="item-info">
+                            <h3>Zona de Risco</h3>
+                            <p class="rating">⭐ 8.7/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABXjEs9dzykmvT5tszzE2FYQ6T8O1Z4kki42zDFMIVuZ8ocE1phxrUlPBCC0SJfdRIrJCHOT-wytMZMK9xie3eJ1p7ccikc7TLDdS1SBO.webp?r=372" alt="matrix resurrections">
+                        <div class="item-info">
+                            <h3>Matrix Resurrections</h3>
+                            <p class="rating">⭐ 6.8/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABbKJ40hHEdyzKf0ckrUWBxbKoeWyyFas0VzkLqlnE6OGMOi0uUEiUcbmCgnfzSIKwhYEWt4YkztdGOlOKSn9MWhmrKZUSh6FDF7atZjY.webp?r=47f" alt="matrix">
+                        <div class="item-info">
+                            <h3>Matrix</h3>
+                            <p class="rating">⭐ 8.4/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABX3-Zees207Ipo2qqKH2RIv6_VfZS0xXqc-B-KZaMT5wkW49PwyslaDWQRa1_kbLorLAKYAGRFofPo6u_G1pnAcla1tLGP5n0VkXlioy.webp?r=586" alt="furiosa uma saga mad max">
+                        <div class="item-info">
+                            <h3>furiosa</h3>
+                            <p class="rating">⭐ 8.9/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABe79angKsMH08PoA5ZdP4auEu-qv2a03CTsoHzFkmzVXnfxUQCJqk1U_T8ONlUyRDYECa_L4hRrRK3cY_QoBr8WDAcm3QMOHCB0kwmgeAynOeezR5QNQIhRnRGaFMhbl-JgR_DV9W8H4Wdh4HqA995oqHZosiB1IiPxCoAPVDw.webp?r=cea" alt="os mercenarios 4">
+                        <div class="item-info">
+                            <h3>os mercenarios 4</h3>
+                            <p class="rating">⭐ 8.6/10</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seção de Comédia -->
+            <section class="content-section">
+                <h2 class="section-title">Comédia</h2>
+                <div class="carousel">
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABSJIDgrAPUqQHgEwUr69t8IowFt8oBtHY76F69wq9HQS8AgaPzPEs7t1S2vuVdkxkqcIEIplypGoMlhwDCo0uBz7qge2z3RYYtVfQ0Gi.webp?r=757" alt="gente grande">
+                        <div class="item-info">
+                            <h3>gente grande</h3>
+                            <p class="rating">⭐ 8.0/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABUdhKYxrUhJDM0Kvg1jWUjoPr8UnBSEXRh0qmebn0WezNhgeEuJtMBgxae0Tqub1qpc7uHIzAuiLdggusI7ZksBBfekkzIyb5cvUBHvB.webp?r=37a" alt="paul o alien fugitivo">
+                        <div class="item-info">
+                            <h3>paul o alien fugitivo</h3>
+                            <p class="rating">⭐ 8.3/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABbb3zqrNnRj7w9mkWB-HurnriaQp7_R7XJ7Np3MKRt4TVoqacV5lB6icWmrK2n9jwH7pF46vgO3zxUkHXeb8K4b-bSXD53dOdPCotwJq.webp?r=087" alt="norbit">
+                        <div class="item-info">
+                            <h3>norbit</h3>
+                            <p class="rating">⭐ 7.9/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABe0J4cw9R_iyaOMjLZQBKVOHBPZIsC4PG7SgoHDWP4eMGAYKBFWrVSgQkw126-6O-ouvMvpyz0xsttcObixEK6VosISaVBZxu5vGIBhq.webp?r=668" alt="road trip">
+                        <div class="item-info">
+                            <h3>road trip</h3>
+                            <p class="rating">⭐ 8.1/10</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://occ-0-1583-1740.1.nflxso.net/dnm/api/v6/0Qzqdxw-HG1AiOKLWWPsFOUDA2E/AAAABaQB-1wWDPwgI2lrNh9ahJmhIl8iznNAAJoWrpebf4kWuDSntl7y_p4DdN41nu4SZrHJXsBEj-tN8yywwldLZWYWZnGa2Q3IYVZ8tup-.webp?r=97a" alt="um suburbano sortudo">
+                        <div class="item-info">
+                            <h3>um suburbano sortudo</h3>
+                            <p class="rating">⭐ 8.5/10</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 StreamFlix. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Privacidade</a>
+                    <a href="#">Termos</a>
+                    <a href="#">Contato</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/sla.js"></script>
+</body>
+</html>
